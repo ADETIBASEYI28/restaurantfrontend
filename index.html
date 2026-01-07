@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deluk fashion </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Deluk fashion</h1>
+        <p>Make your imagination your arena</p>
+    </header>
+
+    <main>
+        <section id="styles">
+            <h2>Our styles</h2>
+            <img src="a248732874518524f902016a42b8d219.jpg" height="370" width="50%">
+            <div class="menu-container">
+                {% for item in menu %}
+                <div class="menu-card">
+                    <h3>{{ item.name }} <span>{{ item.price }}</span></h3>
+                    <p>{{ item.description }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+          <section id="menu">
+            <h2>Our Menu</h2>
+            <div class="menu-container">
+                {% for item in menu %}
+                <div class="menu-card">
+                    <h3>{{ item.name }} <span>{{ item.price }}</span></h3>
+                    <p>{{ item.description }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 The Golden Plate | Open 10am - 10pm</p>
+    </footer>
+</body>
+</html>
